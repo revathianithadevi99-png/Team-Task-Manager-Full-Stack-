@@ -1,3 +1,9 @@
+## Project Status
+
+This project is currently in the learning and development stage. Some features may still need improvements or fixes. I am continuously learning and trying my best to improve the project and full-stack development skills.
+
+
+
 # Team Task Manager – Full Stack Web Application
 
 This project is a beginner-friendly full-stack web application developed to manage team projects and tasks efficiently. The application allows users to create projects, assign tasks, track progress, and manage team collaboration with role-based access control.
